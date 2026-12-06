@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="جست‌وجوی برنامه‌ها در APKPure">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>APK Finder</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brandmark">A<span>F</span></div>
+      <div><div class="brand">APK FINDER</div><div class="sub">جست‌وجوی برنامه در APKPure</div></div>
+      <span class="source">یک منبع: APKPure</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">APP DISCOVERY</div>
+      <h1>برنامه‌ات رو پیدا کن</h1>
+      <p>نام برنامه را بنویس تا در APKPure جست‌وجو شود.</p>
+      <form id="searchForm">
+        <input id="query" type="search" placeholder="مثلاً Telegram یا WhatsApp" autocomplete="off" required>
+        <button id="searchBtn" type="submit">جست‌وجو</button>
+      </form>
+      <div class="hint">آیکون‌ها به‌صورت پیش‌فرض محو هستند؛ برای دیدن هر آیکون روی آن بزن.</div>
+    </section>
+
+    <section class="results-head">
+      <h2>نتایج جست‌وجو</h2>
+      <span id="count"></span>
+    </section>
+    <div id="status" class="status">نام یک برنامه را جست‌وجو کن.</div>
+    <section id="results" class="results"></section>
+
+    <footer>APK Finder فقط لینک صفحه‌های APKPure را نمایش می‌دهد؛ فایل APK را میزبانی یا تأیید نمی‌کند.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

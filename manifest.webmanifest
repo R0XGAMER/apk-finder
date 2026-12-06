@@ -1,0 +1,11 @@
+{
+  "name": "APK Finder",
+  "short_name": "APK Finder",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f18",
+  "theme_color": "#101522",
+  "description": "جست‌وجوی برنامه‌ها در APKPure"
+}
